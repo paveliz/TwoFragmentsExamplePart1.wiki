@@ -1,7 +1,9 @@
+This is a very simple example about how to manipulate two fragments with diferent main layouts.
+
 The main objective of these example is:
 
 - Show "how two" fragments interaction.
-- Show "how to" manipulate the "landscape" layout change.
+- Show "how to" manipulate the "landscape" layout change also combining two fragments.
 
 I'm not separating the fragments in the portrait version, this is
 something that I'm going to show in some other example. But, I'm
@@ -17,3 +19,13 @@ I also added the:
 
 In the AndroidManifest.xml so the app can detect the orientation
 change.
+
+On the default portrait layout I'm going to distribute the two fragments in the same layout, one above the other one. 
+
+![Portrait Layout](https://dl.dropboxusercontent.com/u/5130730/Github/fragment-port.png)
+
+But when you change to landscape, I'm going to distribute in a diferent way, next to each other:
+
+![Landscape View](https://dl.dropboxusercontent.com/u/5130730/Github/fragment-land.png)
+
+On any case, both fragments will continue working and interacting each other without any problem.
